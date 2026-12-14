@@ -22,7 +22,7 @@
   "devDependencies": {
     "@types/node": "^26.6.6",
     "@vitejs/plugin-vue": "^6.0.10",
-    "oxfmt": "^0.72.0",
+    "oxfmt": "^0.82.0",
     "oxlint": "^1.94.0",
     "oxlint-tsgolint": "^7.0.2005",
     "typescript": "^5.9.3",
