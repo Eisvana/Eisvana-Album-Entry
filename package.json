@@ -26,7 +26,7 @@
     "oxlint": "^1.94.0",
     "oxlint-tsgolint": "^7.0.2005",
     "typescript": "^5.9.3",
-    "vite": "^8.4.2",
+    "vite": "^8.4.6",
     "vue-tsc": "^3.4.3"
   }
 }
